@@ -1,0 +1,16 @@
+.topnav
+{
+    display:flex;
+    justify-content: space-between;
+}
+.nav-sub{
+    display:flex;
+    margin-top: 29px;
+    color:rgb(94, 94, 236);
+   justify-content: space-around;
+   max-width: 100vw;
+}
+.heading
+{
+    color:blue;
+}
